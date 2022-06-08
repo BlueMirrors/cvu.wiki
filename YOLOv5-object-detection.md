@@ -6,7 +6,7 @@ Checkout following backends for more specific information
 
 - [TensorRT (NVIDIA-GPU)](https://github.com/BlueMirrors/cvu/wiki/YOLOv5-TensorRT)
 - [ONNX (GPU, CPU)](#onnx)
-- [Torch (GPU, CPU)](#torch)
+- [Torch (GPU, CPU)](https://github.com/BlueMirrors/cvu/wiki/YOLOv5-Torch)
 - [TensorFlow (GPU, CPU, TPU)](#tensorflow)
 - [TFLite (CPU)](#tflite)
 
