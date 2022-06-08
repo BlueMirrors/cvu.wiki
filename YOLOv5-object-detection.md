@@ -4,7 +4,7 @@ This guide explains how to run CVU <img src="https://raw.githubusercontent.com/B
 
 Checkout following backends for more specific information
 
-- [TensorRT (NVIDIA-GPU)](#tensorrt)
+- [TensorRT (NVIDIA-GPU)](https://github.com/BlueMirrors/cvu/wiki/YOLOv5-TensorRT)
 - [ONNX (GPU, CPU)](#onnx)
 - [Torch (GPU, CPU)](#torch)
 - [TensorFlow (GPU, CPU, TPU)](#tensorflow)
