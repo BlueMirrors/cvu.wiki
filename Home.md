@@ -9,4 +9,4 @@ We are working to optimize open source state-of-the-art models for various CV us
 <br> <br>
 
 ## Tutorials
-* YOLOv5 object detection
+* [YOLOv5 object detection](https://github.com/BlueMirrors/cvu/wiki/YOLOv5-object-detection)
