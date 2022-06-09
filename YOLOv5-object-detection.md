@@ -97,7 +97,7 @@ For a successful deployment, precission is also important (i.e. closness to resu
 ## Torch
 
 <details open>
-<img src="[static/zidane_out_torch.jpg](https://github.com/BlueMirrors/cvu/blob/master/static/zidane_out_torch.jpg)">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/zidane_out_torch.jpg">
 <img src="static/bus_out_torch.jpg">
 </details>
 
