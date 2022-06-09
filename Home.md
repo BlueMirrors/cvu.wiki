@@ -12,4 +12,4 @@ We are working to optimize open source state-of-the-art models for various CV us
 * [YOLOv5 object detection](https://github.com/BlueMirrors/cvu/wiki/YOLOv5-object-detection)
 ## Benchmark
 * [Benchmark tool](https://github.com/BlueMirrors/cvu/wiki/Benchmark-tool)
-* [YOLOv5 benchmarking results]()
+* [YOLOv5 benchmarking results](https://github.com/BlueMirrors/cvu/wiki/YOLOv5-benchmarking)
