@@ -98,7 +98,7 @@ For a successful deployment, precission is also important (i.e. closness to resu
 
 <details open>
 <img src="https://github.com/BlueMirrors/cvu/blob/master/static/zidane_out_torch.jpg">
-<img src="static/bus_out_torch.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/bus_out_torch.jpg">
 </details>
 
 <br>
@@ -106,8 +106,8 @@ For a successful deployment, precission is also important (i.e. closness to resu
 ## ONNX
 
 <details close>
-<img src="static/zidane_out_onnx.jpg">
-<img src="static/bus_out_onnx.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/zidane_out_onnx.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/bus_out_onnx.jpg">
 </details>
 
 <br>
@@ -115,8 +115,8 @@ For a successful deployment, precission is also important (i.e. closness to resu
 ## TensorFlow
 
 <details close>
-<img src="static/zidane_out_tensorflow.jpg">
-<img src="static/bus_out_tensorflow.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/zidane_out_tensorflow.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/bus_out_tensorflow.jpg">
 </details>
 
 <br>
@@ -124,7 +124,7 @@ For a successful deployment, precission is also important (i.e. closness to resu
 ## TFLite
 
 <details close>
-<img src="static/zidane_out_tflite.jpg">
-<img src="static/bus_out_tflite.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/zidane_out_tflite.jpg">
+<img src="https://github.com/BlueMirrors/cvu/blob/master/static/bus_out_tflite.jpg">
 </details>
 
