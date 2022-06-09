@@ -12,48 +12,6 @@ Checkout following backends for more specific information
 
 ***
 
-
-# Precission Accuracy (Yolov5)
-
-[Index](#index-)
-
-For a successful deployment, precission is also important (i.e. closness to results of native-framework of trained weights). We will add more numerical results soon, for now we provide image comparison.
-
-## Torch
-
-<details open>
-<img src="static/zidane_out_torch.jpg">
-<img src="static/bus_out_torch.jpg">
-</details>
-
-<br>
-
-## ONNX
-
-<details close>
-<img src="static/zidane_out_onnx.jpg">
-<img src="static/bus_out_onnx.jpg">
-</details>
-
-<br>
-
-## TensorFlow
-
-<details close>
-<img src="static/zidane_out_tensorflow.jpg">
-<img src="static/bus_out_tensorflow.jpg">
-</details>
-
-<br>
-
-## TFLite
-
-<details close>
-<img src="static/zidane_out_tflite.jpg">
-<img src="static/bus_out_tflite.jpg">
-</details>
-
-
 ```python
 from cvu.detector import Detector
 detector = Detector(classes="coco", backend = "torch",
@@ -129,3 +87,44 @@ Every Object detector is implemented in `cvu.detector`, following a common [inte
 As of our first alpha release, we only support `Yolov5s` models.
 
 <br>
+
+# Precission Accuracy (Yolov5)
+
+[Index](#index-)
+
+For a successful deployment, precission is also important (i.e. closness to results of native-framework of trained weights). We will add more numerical results soon, for now we provide image comparison.
+
+## Torch
+
+<details open>
+<img src="static/zidane_out_torch.jpg">
+<img src="static/bus_out_torch.jpg">
+</details>
+
+<br>
+
+## ONNX
+
+<details close>
+<img src="static/zidane_out_onnx.jpg">
+<img src="static/bus_out_onnx.jpg">
+</details>
+
+<br>
+
+## TensorFlow
+
+<details close>
+<img src="static/zidane_out_tensorflow.jpg">
+<img src="static/bus_out_tensorflow.jpg">
+</details>
+
+<br>
+
+## TFLite
+
+<details close>
+<img src="static/zidane_out_tflite.jpg">
+<img src="static/bus_out_tflite.jpg">
+</details>
+
